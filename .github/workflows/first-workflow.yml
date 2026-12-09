@@ -1,0 +1,16 @@
+name: My First GitHub Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Hello from my first GitHub Actions workflow!"
+
+      - name: Display project name
+        run: echo "Project: ${{ vars.PROJECT_NAME }}"
