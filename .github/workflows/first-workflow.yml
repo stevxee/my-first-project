@@ -13,4 +13,4 @@ jobs:
         run: echo "Hello from my first GitHub Actions workflow!"
 
       - name: Display project name
-        run: echo "Project: ${{ vars.PROJECT_NAME }}"
+        run: 'echo "Project: ${{ vars.PROJECT_NAME }}"
